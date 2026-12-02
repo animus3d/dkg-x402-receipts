@@ -1,0 +1,30 @@
+{
+  "name": "dkg-x402-receipts",
+  "version": "0.1.0",
+  "description": "HTTP x402 Agentic Micropayment Settlement & Deterministic Endpoint SLA Receipt ContextGraph Integration for OriginTrail DKG v10",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "dkg-x402": "src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "node src/cli.mjs demo",
+    "mcp": "node src/cli.mjs mcp"
+  },
+  "keywords": [
+    "origintrail",
+    "dkg-v10",
+    "x402",
+    "eip-3009",
+    "eip-712",
+    "solana",
+    "sla",
+    "mcp",
+    "context-graph"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
